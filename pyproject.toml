@@ -1,0 +1,32 @@
+[project]
+name = "goryunova-toxicity-ml-service"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiosqlite>=0.22.1",
+    "alembic>=1.18.4",
+    "bcrypt>=5.0.0",
+    "fastapi>=0.136.1",
+    "joblib>=1.5.3",
+    "loguru>=0.7.3",
+    "numpy>=2.2.6",
+    "pandas>=2.3.3",
+    "passlib>=1.7.4",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.1",
+    "python-jose>=3.5.0",
+    "python-multipart>=0.0.28",
+    "scikit-learn>=1.7.2",
+    "sqlalchemy>=2.0.49",
+    "uvicorn>=0.46.0",
+    "websockets>=16.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.28.1",
+    "pre-commit>=4.6.0",
+    "pytest>=9.0.3",
+]
